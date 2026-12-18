@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f8fc">
+  <title>GitHub 项目分析与对比</title>
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap topbar">
+      <a href="#analyze" class="brand" aria-label="GitHub 项目分析与对比 首页"><img src="/logo.svg" alt="" width="35" height="35">GitHub 项目分析与对比</a>
+      <nav aria-label="主导航">
+        <a href="#analyze" data-route="analyze"><i data-icon="grid"></i>项目分析</a>
+        <a href="#compare" data-route="compare"><i data-icon="compare"></i>项目对比</a>
+        <a href="#history" data-route="history"><i data-icon="history"></i>历史记录</a>
+      </nav>
+      <div class="actions">
+        <button class="plain icon-btn" id="mode" aria-label="切换到深色模式" title="切换到深色模式"></button>
+        <span class="divider"></span>
+        <button class="plain" id="help" aria-label="使用帮助"><i data-icon="help"></i><span>使用帮助</span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="hero">
+      <div class="art"></div>
+      <div class="wrap hero-inner">
+        <h1>GitHub 项目分析与对比</h1>
+        <form id="analyze" name="search" autocomplete="off">
+          <div class="search">
+            <i data-icon="github" data-size="25"></i>
+            <input type="text" id="repo" name="repo" aria-label="GitHub 仓库地址" placeholder="粘贴 GitHub 仓库链接或输入 owner/repo" maxlength="2048" spellcheck="false" autocorrect="off" autocapitalize="off">
+            <button type="button" class="plain icon-btn" id="clear-input" aria-label="清空输入" hidden><i data-icon="x"></i></button>
+            <button type="submit" class="primary" id="submit"><i data-icon="search" data-size="19"></i>开始分析</button>
+          </div>
+          <div class="examples" id="examples"></div>
+        </form>
+      </div>
+    </section>
+    <div class="wrap" id="workspace">
+      <div role="status" id="notice" hidden></div>
+      <div id="content"><div class="loading"><i class="spinner"></i>正在读取本机报告…</div></div>
+    </div>
+  </main>
+  <footer class="wrap"><span>GitHub 项目分析与对比</span><b>·</b> 数据来自 GitHub 公开仓库 <b>·</b> 分析记录保存在本机</footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>
