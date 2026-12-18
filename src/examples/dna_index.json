@@ -1,0 +1,1363 @@
+[
+ {
+  "name": "aio-libs/aiohttp",
+  "revision": "9d1c5ca7d5c4d3b33cdaa044e655a92d7b598993",
+  "readme_path": "README.rst",
+  "fetched": "2026-12-17T15:59:32Z",
+  "dna": [
+   {
+    "id": "http-client",
+    "label": "发送 HTTP 请求",
+    "detail": "从网站或接口请求数据，也可以向服务提交内容。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "Asynchronous HTTP client/server framework for asyncio and Python"
+     },
+     {
+      "source": "主题",
+      "text": "http-client"
+     },
+     {
+      "source": "README",
+      "text": "Async http client/server framework"
+     }
+    ]
+   },
+   {
+    "id": "http-server",
+    "label": "提供 HTTP 服务",
+    "detail": "接收来自网页或其他程序的请求，并返回结果。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "Asynchronous HTTP client/server framework for asyncio and Python"
+     },
+     {
+      "source": "主题",
+      "text": "http-server"
+     },
+     {
+      "source": "README",
+      "text": "Async http client/server framework"
+     }
+    ]
+   },
+   {
+    "id": "websocket",
+    "label": "双向实时通信",
+    "detail": "通过 WebSocket 保持连接，让两端随时互发消息。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Supports both client and server Web-Sockets out-of-the-box and avoids Callback Hell."
+     },
+     {
+      "source": "目录",
+      "text": "aiohttp/client_ws.py"
+     }
+    ]
+   },
+   {
+    "id": "cookies",
+    "label": "管理 Cookie",
+    "detail": "保存或传递网站用于识别会话的小段数据。",
+    "proof": [
+     {
+      "source": "目录",
+      "text": "aiohttp/cookiejar.py"
+     }
+    ]
+   },
+   {
+    "id": "asyncio",
+    "label": "异步处理请求",
+    "detail": "等待一个请求返回时，还可以处理其他工作。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "Asynchronous HTTP client/server framework for asyncio and Python"
+     },
+     {
+      "source": "主题",
+      "text": "asyncio"
+     },
+     {
+      "source": "README",
+      "text": "Async http client/server framework"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "axios/axios",
+  "revision": "d0b4227ce75fd93ff069aecda4b45361db4371cb",
+  "readme_path": "README.md",
+  "fetched": "2026-12-17T15:59:58Z",
+  "dna": [
+   {
+    "id": "http-client",
+    "label": "发送 HTTP 请求",
+    "detail": "从网站或接口请求数据，也可以向服务提交内容。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "Promise based HTTP client for the browser and node.js"
+     },
+     {
+      "source": "主题",
+      "text": "http-client"
+     },
+     {
+      "source": "README",
+      "text": "Promise based HTTP client for the browser and node.js"
+     }
+    ]
+   },
+   {
+    "id": "interceptors",
+    "label": "拦截请求与响应",
+    "detail": "在发出请求或收到结果时，自动加入自己的处理步骤。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Intercept requests and responses to add custom logic or transform data."
+     }
+    ]
+   },
+   {
+    "id": "request-cancellation",
+    "label": "取消请求",
+    "detail": "在等待过程中主动中止一次请求。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Cancel requests with built-in cancellation APIs."
+     }
+    ]
+   },
+   {
+    "id": "asyncio",
+    "label": "异步处理请求",
+    "detail": "等待一个请求返回时，还可以处理其他工作。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Use the Promise API for asynchronous request handling."
+     }
+    ]
+   },
+   {
+    "id": "http2",
+    "label": "使用 HTTP/2",
+    "detail": "能通过 HTTP/2 协议传输数据。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "HTTP/2 support"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "encode/httpx",
+  "revision": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+  "readme_path": "README.md",
+  "fetched": "2026-12-17T15:59:29Z",
+  "dna": [
+   {
+    "id": "http-client",
+    "label": "发送 HTTP 请求",
+    "detail": "从网站或接口请求数据，也可以向服务提交内容。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "A next generation HTTP client for Python."
+     },
+     {
+      "source": "README",
+      "text": "HTTPX - A next-generation HTTP client for Python."
+     }
+    ]
+   },
+   {
+    "id": "connection-pooling",
+    "label": "复用网络连接",
+    "detail": "多次请求可以共用已有的连接。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Keep-Alive & Connection Pooling"
+     }
+    ]
+   },
+   {
+    "id": "cookies",
+    "label": "管理 Cookie",
+    "detail": "保存或传递网站用于识别会话的小段数据。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Sessions with Cookie Persistence"
+     }
+    ]
+   },
+   {
+    "id": "decompression",
+    "label": "自动解压响应",
+    "detail": "自动解压服务返回的压缩内容。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Automatic Decompression"
+     }
+    ]
+   },
+   {
+    "id": "file-upload",
+    "label": "上传文件",
+    "detail": "把本地文件发送给远程服务。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Multipart File Uploads"
+     }
+    ]
+   },
+   {
+    "id": "proxy",
+    "label": "使用代理",
+    "detail": "通过代理服务器转发网络请求。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "HTTP(S) Proxy Support"
+     }
+    ]
+   },
+   {
+    "id": "streaming-download",
+    "label": "流式下载",
+    "detail": "可以边接收边处理数据，适合大文件。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Streaming Downloads"
+     }
+    ]
+   },
+   {
+    "id": "authentication",
+    "label": "身份验证",
+    "detail": "支持在请求中验证用户或程序身份。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Basic/Digest Authentication"
+     },
+     {
+      "source": "目录",
+      "text": "httpx/_auth.py"
+     }
+    ]
+   },
+   {
+    "id": "asyncio",
+    "label": "异步处理请求",
+    "detail": "等待一个请求返回时，还可以处理其他工作。",
+    "proof": [
+     {
+      "source": "主题",
+      "text": "asyncio"
+     },
+     {
+      "source": "README",
+      "text": "…ted command line client, has support for both HTTP/1.1 and HTTP/2, and provides both sync and async APIs."
+     }
+    ]
+   },
+   {
+    "id": "timeout",
+    "label": "设置请求超时",
+    "detail": "可以限制等待网络请求的时长。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Strict timeouts everywhere."
+     }
+    ]
+   },
+   {
+    "id": "http2",
+    "label": "使用 HTTP/2",
+    "detail": "能通过 HTTP/2 协议传输数据。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "…ted command line client, has support for both HTTP/1.1 and HTTP/2, and provides both sync and async APIs."
+     }
+    ]
+   },
+   {
+    "id": "cli",
+    "label": "命令行操作",
+    "detail": "可以在终端输入命令使用项目。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "It includes an integrated command line client, has support for both HTTP/1.1 and HTTP/2, and provides bot…"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "helix-editor/helix",
+  "revision": "ffcec2edeb996a0169ca50e5d3e707cf1a1fb4b4",
+  "readme_path": "README.md",
+  "fetched": "2026-12-17T15:59:45Z",
+  "dna": [
+   {
+    "id": "code-editor",
+    "label": "编辑代码",
+    "detail": "在编辑器里打开、修改源代码或文本。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "A post-modern modal text editor."
+     },
+     {
+      "source": "主题",
+      "text": "text-editor"
+     },
+     {
+      "source": "README",
+      "text": "Smart, incremental syntax highlighting and code editing via tree-sitter"
+     }
+    ]
+   },
+   {
+    "id": "syntax-highlighting",
+    "label": "语法高亮",
+    "detail": "用不同颜色区分关键字、变量和其他语法元素。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Smart, incremental syntax highlighting and code editing via tree-sitter"
+     }
+    ]
+   },
+   {
+    "id": "debugging",
+    "label": "调试程序",
+    "detail": "帮助定位运行中的代码问题。",
+    "proof": [
+     {
+      "source": "目录",
+      "text": "helix-dap"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "httpie/cli",
+  "revision": "5b604c37c6c67e18e7c3e9aee6c88a8c22b98345",
+  "readme_path": "README.md",
+  "fetched": "2026-12-17T15:59:31Z",
+  "dna": [
+   {
+    "id": "http-client",
+    "label": "发送 HTTP 请求",
+    "detail": "从网站或接口请求数据，也可以向服务提交内容。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era."
+     },
+     {
+      "source": "主题",
+      "text": "api-client"
+     },
+     {
+      "source": "README",
+      "text": "HTTPie CLI: human-friendly HTTP client for the API era"
+     }
+    ]
+   },
+   {
+    "id": "file-upload",
+    "label": "上传文件",
+    "detail": "把本地文件发送给远程服务。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Forms and file uploads"
+     }
+    ]
+   },
+   {
+    "id": "api-testing",
+    "label": "测试接口",
+    "detail": "向接口发送测试请求，查看返回结果。",
+    "proof": [
+     {
+      "source": "主题",
+      "text": "api-testing"
+     }
+    ]
+   },
+   {
+    "id": "cli",
+    "label": "命令行操作",
+    "detail": "可以在终端输入命令使用项目。",
+    "proof": [
+     {
+      "source": "主题",
+      "text": "cli"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "microsoft/vscode",
+  "revision": "90e598d9fb9a6d540975ac351c7ab64e379c93aa",
+  "readme_path": "README.md",
+  "fetched": "2026-12-17T15:19:57+00:00",
+  "dna": [
+   {
+    "id": "code-editor",
+    "label": "编辑代码",
+    "detail": "在编辑器里打开、修改源代码或文本。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "Visual Studio Code"
+     },
+     {
+      "source": "README",
+      "text": "Visual Studio Code"
+     }
+    ]
+   },
+   {
+    "id": "debugging",
+    "label": "调试程序",
+    "detail": "帮助定位运行中的代码问题。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "… understanding support along with lightweight debugging, a rich extensibility model, and lightweight inte…"
+     }
+    ]
+   },
+   {
+    "id": "git-client",
+    "label": "管理 Git 版本",
+    "detail": "查看变更、提交代码或操作 Git 仓库。",
+    "proof": [
+     {
+      "source": "目录",
+      "text": "extensions/git"
+     }
+    ]
+   },
+   {
+    "id": "plugin-system",
+    "label": "扩展插件",
+    "detail": "可以通过插件增加额外功能。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "… with lightweight debugging, a rich extensibility model, and lightweight integration with existing tools."
+     },
+     {
+      "source": "目录",
+      "text": "extensions"
+     }
+    ]
+   },
+   {
+    "id": "cli",
+    "label": "命令行操作",
+    "detail": "可以在终端输入命令使用项目。",
+    "proof": [
+     {
+      "source": "目录",
+      "text": "cli"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "neovim/neovim",
+  "revision": "f330de5e5ddab1b64555c72bc0862b1287f39f54",
+  "readme_path": "README.md",
+  "fetched": "2026-12-17T15:59:47Z",
+  "dna": [
+   {
+    "id": "code-editor",
+    "label": "编辑代码",
+    "detail": "在编辑器里打开、修改源代码或文本。",
+    "proof": [
+     {
+      "source": "主题",
+      "text": "text-editor"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "nuxt/nuxt",
+  "revision": "a5f46c09ee9284242b69e97c2699cc16fd4bda53",
+  "readme_path": "README.md",
+  "fetched": "2026-12-17T15:59:41Z",
+  "dna": [
+   {
+    "id": "web-framework",
+    "label": "构建 Web 应用",
+    "detail": "提供组织和开发网站或 Web 应用的框架。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "The full-stack Vue framework."
+     },
+     {
+      "source": "README",
+      "text": "…o create type-safe, performant and production-grade full-stack web applications and websites with Vue.js."
+     }
+    ]
+   },
+   {
+    "id": "ssr",
+    "label": "服务端渲染",
+    "detail": "服务器先生成网页内容，再把页面发给浏览器。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Server-side rendering, static site generation, hybrid rendering and edge-side rendering"
+     }
+    ]
+   },
+   {
+    "id": "static-site-generator",
+    "label": "生成静态网页",
+    "detail": "提前把页面生成文件，便于直接部署。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Server-side rendering, static site generation, hybrid rendering and edge-side rendering"
+     }
+    ]
+   },
+   {
+    "id": "bundler",
+    "label": "打包应用",
+    "detail": "把项目依赖和代码整理成可发布的文件。",
+    "proof": [
+     {
+      "source": "目录",
+      "text": "packages/webpack"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "psf/requests",
+  "revision": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+  "readme_path": "README.md",
+  "fetched": "2026-12-17T15:59:30Z",
+  "dna": [
+   {
+    "id": "http-client",
+    "label": "发送 HTTP 请求",
+    "detail": "从网站或接口请求数据，也可以向服务提交内容。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "A simple, yet elegant, HTTP library."
+     },
+     {
+      "source": "README",
+      "text": "Requests is a simple, yet elegant, HTTP library."
+     }
+    ]
+   },
+   {
+    "id": "cookies",
+    "label": "管理 Cookie",
+    "detail": "保存或传递网站用于识别会话的小段数据。",
+    "proof": [
+     {
+      "source": "主题",
+      "text": "cookies"
+     },
+     {
+      "source": "README",
+      "text": "Sessions with Cookie Persistence"
+     },
+     {
+      "source": "目录",
+      "text": "src/requests/cookies.py"
+     }
+    ]
+   },
+   {
+    "id": "connection-pooling",
+    "label": "复用网络连接",
+    "detail": "多次请求可以共用已有的连接。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Keep-Alive & Connection Pooling"
+     }
+    ]
+   },
+   {
+    "id": "decompression",
+    "label": "自动解压响应",
+    "detail": "自动解压服务返回的压缩内容。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Automatic Content Decompression and Decoding"
+     }
+    ]
+   },
+   {
+    "id": "file-upload",
+    "label": "上传文件",
+    "detail": "把本地文件发送给远程服务。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Multi-part File Uploads"
+     }
+    ]
+   },
+   {
+    "id": "proxy",
+    "label": "使用代理",
+    "detail": "通过代理服务器转发网络请求。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "SOCKS Proxy Support"
+     }
+    ]
+   },
+   {
+    "id": "streaming-download",
+    "label": "流式下载",
+    "detail": "可以边接收边处理数据，适合大文件。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Streaming Downloads"
+     }
+    ]
+   },
+   {
+    "id": "authentication",
+    "label": "身份验证",
+    "detail": "支持在请求中验证用户或程序身份。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Basic & Digest Authentication"
+     },
+     {
+      "source": "目录",
+      "text": "src/requests/auth.py"
+     }
+    ]
+   },
+   {
+    "id": "timeout",
+    "label": "设置请求超时",
+    "detail": "可以限制等待网络请求的时长。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Connection Timeouts"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "react/react",
+  "revision": "e1dc39a000fdca480a56ed38ea9fbb25c1729037",
+  "readme_path": "README.md",
+  "fetched": "2026-12-17T15:59:34Z",
+  "dna": [
+   {
+    "id": "ui-framework",
+    "label": "构建交互界面",
+    "detail": "组织页面视图，响应用户操作和界面变化。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "The library for web and native user interfaces."
+     },
+     {
+      "source": "README",
+      "text": "React is a JavaScript library for building user interfaces."
+     }
+    ]
+   },
+   {
+    "id": "hot-reload",
+    "label": "热更新",
+    "detail": "开发中修改代码后，可以快速看到更新结果。",
+    "proof": [
+     {
+      "source": "目录",
+      "text": "packages/react-refresh"
+     }
+    ]
+   },
+   {
+    "id": "ssr",
+    "label": "服务端渲染",
+    "detail": "服务器先生成网页内容，再把页面发给浏览器。",
+    "proof": [
+     {
+      "source": "目录",
+      "text": "packages/react-server"
+     }
+    ]
+   },
+   {
+    "id": "components",
+    "label": "复用界面组件",
+    "detail": "把页面拆为可重复使用的独立组件。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Component-Based: Build encapsulated components that manage their own state, then compose them to make com…"
+     }
+    ]
+   },
+   {
+    "id": "compiler",
+    "label": "编译代码",
+    "detail": "把源代码或模板转换为另一种可用形式。",
+    "proof": [
+     {
+      "source": "目录",
+      "text": "compiler"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "sindresorhus/ky",
+  "revision": "1feef4d0774c3704a5bf1e36f3c9f4e10367b72a",
+  "readme_path": "readme.md",
+  "fetched": "2026-12-17T15:59:57Z",
+  "dna": [
+   {
+    "id": "http-client",
+    "label": "发送 HTTP 请求",
+    "detail": "从网站或接口请求数据，也可以向服务提交内容。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "🌳 Tiny & elegant JavaScript HTTP client based on the Fetch API"
+     },
+     {
+      "source": "主题",
+      "text": "http-client"
+     },
+     {
+      "source": "README",
+      "text": "Ky is a tiny and elegant HTTP client based on the Fetch API"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "solidjs/solid",
+  "revision": "447c46b4ea82cde64f3a8b9aed60d04718ec467c",
+  "readme_path": "README.md",
+  "fetched": "2026-12-17T15:59:44Z",
+  "dna": [
+   {
+    "id": "ui-framework",
+    "label": "构建交互界面",
+    "detail": "组织页面视图，响应用户操作和界面变化。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "A declarative, efficient, and flexible JavaScript library for building user interfaces."
+     },
+     {
+      "source": "README",
+      "text": "Solid is a declarative JavaScript library for building user interfaces."
+     }
+    ]
+   },
+   {
+    "id": "reactivity",
+    "label": "响应式更新",
+    "detail": "数据变化时自动更新依赖这些数据的内容。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "… of a Virtual DOM, it compiles templates to real DOM nodes and updates them with fine-grained reactivity."
+     },
+     {
+      "source": "目录",
+      "text": "packages/signals"
+     }
+    ]
+   },
+   {
+    "id": "ssr",
+    "label": "服务端渲染",
+    "detail": "服务器先生成网页内容，再把页面发给浏览器。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Streaming SSR and progressive hydration."
+     }
+    ]
+   },
+   {
+    "id": "compiler",
+    "label": "编译代码",
+    "detail": "把源代码或模板转换为另一种可用形式。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Instead of a Virtual DOM, it compiles templates to real DOM nodes and updates them with fine-grained reac…"
+     },
+     {
+      "source": "目录",
+      "text": "packages/compiler"
+     }
+    ]
+   },
+   {
+    "id": "components",
+    "label": "复用界面组件",
+    "detail": "把页面拆为可重复使用的独立组件。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Growing ecosystem of primitives, component libraries, and build-time utilities."
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "sveltejs/kit",
+  "revision": "3b204df3ccbb2e11238088b451d8524ceed2e669",
+  "readme_path": "README.md",
+  "fetched": "2026-12-17T15:59:40Z",
+  "dna": [
+   {
+    "id": "web-framework",
+    "label": "构建 Web 应用",
+    "detail": "提供组织和开发网站或 Web 应用的框架。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "web development, streamlined"
+     },
+     {
+      "source": "README",
+      "text": "Web development, streamlined."
+     }
+    ]
+   },
+   {
+    "id": "static-site-generator",
+    "label": "生成静态网页",
+    "detail": "提前把页面生成文件，便于直接部署。",
+    "proof": [
+     {
+      "source": "目录",
+      "text": "packages/adapter-static"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "sveltejs/svelte",
+  "revision": "3696eade3b7920da46eac92197a56243691f45f2",
+  "readme_path": "README.md",
+  "fetched": "2026-12-17T15:59:42Z",
+  "dna": [
+   {
+    "id": "ui-framework",
+    "label": "构建交互界面",
+    "detail": "组织页面视图，响应用户操作和界面变化。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "It's a compiler that takes your declarative components and converts them into efficient JavaScript that s…"
+     }
+    ]
+   },
+   {
+    "id": "compiler",
+    "label": "编译代码",
+    "detail": "把源代码或模板转换为另一种可用形式。",
+    "proof": [
+     {
+      "source": "主题",
+      "text": "compiler"
+     },
+     {
+      "source": "README",
+      "text": "It's a compiler that takes your declarative components and converts them into efficient JavaScript that s…"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "urllib3/urllib3",
+  "revision": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+  "readme_path": "README.md",
+  "fetched": "2026-12-17T15:59:28Z",
+  "dna": [
+   {
+    "id": "http-client",
+    "label": "发送 HTTP 请求",
+    "detail": "从网站或接口请求数据，也可以向服务提交内容。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "urllib3 is a user-friendly HTTP client library for Python"
+     },
+     {
+      "source": "主题",
+      "text": "http-client"
+     },
+     {
+      "source": "README",
+      "text": "urllib3 is a powerful, user-friendly HTTP client for Python."
+     }
+    ]
+   },
+   {
+    "id": "connection-pooling",
+    "label": "复用网络连接",
+    "detail": "多次请求可以共用已有的连接。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Connection pooling."
+     },
+     {
+      "source": "目录",
+      "text": "src/urllib3/connectionpool.py"
+     }
+    ]
+   },
+   {
+    "id": "file-upload",
+    "label": "上传文件",
+    "detail": "把本地文件发送给远程服务。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "File uploads with multipart encoding."
+     }
+    ]
+   },
+   {
+    "id": "proxy",
+    "label": "使用代理",
+    "detail": "通过代理服务器转发网络请求。",
+    "proof": [
+     {
+      "source": "README",
+      "text": "Proxy support for HTTP and SOCKS."
+     }
+    ]
+   },
+   {
+    "id": "http2",
+    "label": "使用 HTTP/2",
+    "detail": "能通过 HTTP/2 协议传输数据。",
+    "proof": [
+     {
+      "source": "目录",
+      "text": "src/urllib3/http2"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "vercel/next.js",
+  "revision": "41a7cb1400f102a16aeaf6b1d6061841b06a708d",
+  "readme_path": "packages/next/README.md",
+  "fetched": "2026-12-17T15:19:37+00:00",
+  "dna": [
+   {
+    "id": "web-framework",
+    "label": "构建 Web 应用",
+    "detail": "提供组织和开发网站或 Web 应用的框架。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "The React Framework"
+     },
+     {
+      "source": "README",
+      "text": "…es, Next.js enables you to create full-stack web applications by extending the latest React features, and…"
+     }
+    ]
+   },
+   {
+    "id": "bundler",
+    "label": "打包应用",
+    "detail": "把项目依赖和代码整理成可发布的文件。",
+    "proof": [
+     {
+      "source": "目录",
+      "text": "turbopack"
+     }
+    ]
+   },
+   {
+    "id": "compiler",
+    "label": "编译代码",
+    "detail": "把源代码或模板转换为另一种可用形式。",
+    "proof": [
+     {
+      "source": "主题",
+      "text": "compiler"
+     },
+     {
+      "source": "目录",
+      "text": "packages/next-swc"
+     }
+    ]
+   },
+   {
+    "id": "components",
+    "label": "复用界面组件",
+    "detail": "把页面拆为可重复使用的独立组件。",
+    "proof": [
+     {
+      "source": "主题",
+      "text": "components"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "vuejs/core",
+  "revision": "ede97e29f65bf635c08136a35b2b36d0eb6eb23e",
+  "readme_path": "README.md",
+  "fetched": "2026-12-17T15:59:34Z",
+  "dna": [
+   {
+    "id": "web-framework",
+    "label": "构建 Web 应用",
+    "detail": "提供组织和开发网站或 Web 应用的框架。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web."
+     }
+    ]
+   },
+   {
+    "id": "ui-framework",
+    "label": "构建交互界面",
+    "detail": "组织页面视图，响应用户操作和界面变化。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web."
+     }
+    ]
+   },
+   {
+    "id": "ssr",
+    "label": "服务端渲染",
+    "detail": "服务器先生成网页内容，再把页面发给浏览器。",
+    "proof": [
+     {
+      "source": "目录",
+      "text": "packages/compiler-ssr"
+     }
+    ]
+   },
+   {
+    "id": "reactivity",
+    "label": "响应式更新",
+    "detail": "数据变化时自动更新依赖这些数据的内容。",
+    "proof": [
+     {
+      "source": "目录",
+      "text": "packages/reactivity"
+     }
+    ]
+   },
+   {
+    "id": "compiler",
+    "label": "编译代码",
+    "detail": "把源代码或模板转换为另一种可用形式。",
+    "proof": [
+     {
+      "source": "目录",
+      "text": "packages/compiler-core"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "withastro/astro",
+  "revision": "4aa7686a7a602355d82643406d7c09f962e733fc",
+  "readme_path": "README.md",
+  "fetched": "2026-12-17T15:59:42Z",
+  "dna": [
+   {
+    "id": "web-framework",
+    "label": "构建 Web 应用",
+    "detail": "提供组织和开发网站或 Web 应用的框架。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "The web framework for content-driven websites."
+     }
+    ]
+   },
+   {
+    "id": "components",
+    "label": "复用界面组件",
+    "detail": "把页面拆为可重复使用的独立组件。",
+    "proof": [
+     {
+      "source": "主题",
+      "text": "components"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ },
+ {
+  "name": "zed-industries/zed",
+  "revision": "729ff577c89b4a54253cd8cde5fa253e7a0c6c88",
+  "readme_path": "README.md",
+  "fetched": "2026-12-17T15:59:45Z",
+  "dna": [
+   {
+    "id": "code-editor",
+    "label": "编辑代码",
+    "detail": "在编辑器里打开、修改源代码或文本。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "…f thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter."
+     },
+     {
+      "source": "主题",
+      "text": "text-editor"
+     },
+     {
+      "source": "README",
+      "text": "Welcome to Zed, a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter."
+     }
+    ]
+   },
+   {
+    "id": "collaboration",
+    "label": "多人协作",
+    "detail": "多人可以共同编辑或同步工作。",
+    "proof": [
+     {
+      "source": "简介",
+      "text": "…f thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter."
+     },
+     {
+      "source": "README",
+      "text": "Welcome to Zed, a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter."
+     }
+    ]
+   },
+   {
+    "id": "plugin-system",
+    "label": "扩展插件",
+    "detail": "可以通过插件增加额外功能。",
+    "proof": [
+     {
+      "source": "目录",
+      "text": "extensions"
+     }
+    ]
+   }
+  ],
+  "dna_sources": [
+   "简介",
+   "主题",
+   "README",
+   "目录"
+  ],
+  "archived": false,
+  "fork": false
+ }
+]
